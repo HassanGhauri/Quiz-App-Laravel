@@ -6,7 +6,7 @@ This Laravel 11 application provides the REST API for Crescent Quizzes. It manag
 
 - PHP `8.2` or later
 - Composer
-- SQLite (default) or another database supported by Laravel
+- Mysql (default) or another database supported by Laravel
 
 ## Install
 
